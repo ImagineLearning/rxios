@@ -52,7 +52,7 @@
     "testEnvironment": "node"
   },
   "dependencies": {
-    "axios": "^0.18.0",
+    "axios": "^0.21.2",
     "rxjs": "^6.5.2",
     "rxjs-compat": "^6.5.2"
   }
